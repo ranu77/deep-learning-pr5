@@ -1,0 +1,18 @@
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# OS & temporary files
+.DS_Store
+Thumbs.db
+*.log
+
+# Model caches / large local artifacts (if generated locally)
+.cache/
+*.pt
+*.pth
+*.safetensors
+*.bin
